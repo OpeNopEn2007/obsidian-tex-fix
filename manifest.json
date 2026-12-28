@@ -1,0 +1,9 @@
+{
+  "id": "tex-fix",
+  "name": "TeX Fix",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "粘贴时自动转换公式定界符，也可以用命令整理当前笔记。",
+  "author": "OpenOpen",
+  "isDesktopOnly": false
+}
